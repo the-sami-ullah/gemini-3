@@ -1,0 +1,5 @@
+{
+  "name": "AI Meeting-to-Action Tracker",
+  "description": "An intelligent tool to transform messy meeting notes into structured, actionable tasks with owners, deadlines, and summary metrics.",
+  "requestFramePermissions": []
+}
